@@ -9,4 +9,19 @@ else
 {
 Console.WriteLine ("Наденьте тёплую одежду");
 }
-Console.WriteLine ("Хорошего дня!");
+Console.WriteLine("Хорошего дня!");
+
+
+
+
+Console.WriteLine("Температура ниже 0?");
+a = Console.ReadLine();
+if (a = "Да")
+{
+   Console.WriteLine ("Наденьте шубу");
+}
+else
+{
+    Console.WriteLine("Наденьте куртку"); 
+}
+Console.WriteLine("Конец");
