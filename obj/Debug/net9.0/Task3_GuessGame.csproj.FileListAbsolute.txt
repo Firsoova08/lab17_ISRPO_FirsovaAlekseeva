@@ -1,0 +1,14 @@
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\bin\Debug\net9.0\Task3_GuessGame.exe
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\bin\Debug\net9.0\Task3_GuessGame.deps.json
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\bin\Debug\net9.0\Task3_GuessGame.runtimeconfig.json
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\bin\Debug\net9.0\Task3_GuessGame.dll
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\bin\Debug\net9.0\Task3_GuessGame.pdb
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.GeneratedMSBuildEditorConfig.editorconfig
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.AssemblyInfoInputs.cache
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.AssemblyInfo.cs
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.csproj.CoreCompileInputs.cache
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.dll
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\refint\Task3_GuessGame.dll
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.pdb
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\Task3_GuessGame.genruntimeconfig.cache
+E:\Lab17_Algorithms_AlekseevaFirsova\examples\Task3_GuessGame\obj\Debug\net9.0\ref\Task3_GuessGame.dll
